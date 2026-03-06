@@ -1,0 +1,48 @@
+#widget > span {
+    color: #F7F7F7;
+}
+
+.mini-habit-name {
+    white-space: nowrap;
+    color: #F7F7F7;
+    max-width: 30%;
+}
+
+.mini-habit-cell {
+    padding: 1px;
+}
+
+.mini-habit-marker {
+    width: 12px!important;
+    height: 12px!important;
+    text-align: center;
+    border: 1px solid #CCC;
+}
+
+.mini-habit-marker-done {
+    background: limegreen;
+    border: 1px solid limegreen;
+}
+
+.mini-habit-table {
+    font-size: 11px;
+}
+
+#widget {
+    font-family: sans-serif;
+    font-size: 11px;
+    padding: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #282828;
+    background: -webkit-gradient(linear, left top, left bottom, from(#282828), to(#101010));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body {
+    background: #282828;
+}
