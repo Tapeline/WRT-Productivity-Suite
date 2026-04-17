@@ -1,0 +1,51 @@
+name: Build and publish
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release-habittracker:
+    name: Publish Habit Tracker
+    runs-on: ubuntu-latest
+    permissions: write-all
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: |
+          cd HabitTracker
+          python -m build build package
+
+      - name: Debug
+        run: echo "Updating release ${{ github.ref_name }}"
+
+      - name: Update release
+        run: |
+          cd HabitTracker
+          gh release upload ${{ github.ref_name }} HabitTracker.wgz
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  release-todolist:
+    name: Publish Todo List
+    runs-on: ubuntu-latest
+    permissions: write-all
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: |
+          cd TodoList
+          python -m build build package
+
+      - name: Debug
+        run: echo "Updating release ${{ github.ref_name }}"
+
+      - name: Update release
+        run: |
+          cd TodoList
+          gh release upload ${{ github.ref_name }} TodoList.wgz
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
