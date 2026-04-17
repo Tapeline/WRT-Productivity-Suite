@@ -17,8 +17,8 @@ A set of little WRT-based widgets I wrote for myself
 
 Screenshots
 
-![](assets/todo/shot.png)
 ![](assets/todo/shot(01).png)
 ![](assets/todo/shot(02).png)
 ![](assets/todo/shot(03).png)
 ![](assets/todo/shot(04).png)
+![](assets/todo/shot.png)
