@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background: #282828;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Nokia Sans", sans-serif;
+}
+
+#fullscreen {
+    width: 100%;
+    height: 100%;
+}
+
+#widget {
+    width: 100%;
+    height: 100%;
+}
+
+.ui-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 64px;
+    background-image: url("../img/ui/bottomnav.png");
+    display: table;
+    table-layout: fixed;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.ui-bottom-nav-button {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.ui-bottom-nav-button {
+    text-align: center;
+}
+
+.ui-bottom-nav-button:first-child {
+    text-align: left;
+}
+
+.ui-bottom-nav-button:last-child {
+    text-align: right;
+}
+
+.ui-bottom-nav-button button {
+    background: none;
+    border: none;
+    outline: none;
+    transition: 200ms;
+    height: 46px;
+}
+
+.ui-bottom-nav-button button:active, .ui-bottom-nav-button button:hover {
+    background: #288AE5;
+    transition: 200ms;
+}
+
+span, h3, p {
+    color: #F7F7F7;
+}
+
+.ui-top-bar {
+    width: 100%;
+    height: 46px;
+    background-image: url("../img/ui/topnav.png");
+}
+
+.ui-top-bar span {
+    line-height: 46px;
+    width: 100%;
+    font-size: 16px;
+    color: #F7F7F7;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.hidden {
+    height: 0 !important;
+    width: 0 !important;
+    border: none !important;
+    visibility: hidden !important;
+    display: none !important;
+}
+
+.content {
+    padding: 16px;
+}
+
+.ui-radio-button-group {
+    height: 40px;
+    display: table;
+    table-layout: fixed;
+    border-radius: 8px;
+}
+
+.ui-radio-button {
+    display: table-cell;
+}
+
+.ui-radio-button button {
+    text-align: center;
+    color: #282828;
+    outline: none;
+    border: 1px solid #F0F0F0;
+    background: #F7F7F7;
+    width: 100%;
+    height: 100%;
+}
+
+.ui-radio-button.ui-selected button, .ui-radio-button button:active {
+    border-color: #2ec2ff;
+}
+
+.ui-radio-button button {
+    border-radius: 0;
+}
+
+.ui-radio-button:first-child button {
+    border-radius: 8px 0 0 8px;
+}
+
+.ui-radio-button:last-child button {
+    border-radius: 0 8px 8px 0;
+}
+
+.ui-navbar-aware {
+    padding-bottom: 72px;
+}

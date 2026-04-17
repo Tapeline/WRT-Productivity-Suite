@@ -10,7 +10,7 @@ body {
 .app-header {
     height: 48px;
     background: #282828;
-    background: -webkit-gradient(linear, left top, left bottom, from(#101010), to(#282828));
+    background: -webkit-gradient(linear, left top, left bottom, from(#555555), to(#404040));
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -60,47 +60,16 @@ body {
     padding: 16px;
 }
 
-.habit-name {
-    white-space: wrap;
-    word-wrap: break-word;
-    word-break: break-word;
-    color: #F7F7F7;
-    border-right: 1px solid #CCC;
-    padding-right: 12px;
+input {
+    border-radius: 8px;
+    font-size: 16px;
 }
 
-.habit-cell {
-    padding: 4px;
+h1, h2, h3, h4, h5, h6 {
+    font-weight: lighter;
 }
 
-.habit-cell-first {
-    padding-left: 12px;
-}
-
-.habit-name button {
-    border: none;
-    background: none;
-    color: #F7F7F7;
-}
-
-.habit-cell img {
-    border: none;
-}
-
-.habit-marker {
-    width: 20px!important;
-    height: 20px!important;
-    text-align: center;
-    border: 1px solid #CCC;
-}
-
-.habit-marker-done {
-    background: limegreen;
-    border: 1px solid limegreen;
-}
-
-.habit-table {
-    font-size: 14px;
-    border: none;
-    border-collapse:collapse;
+#fullscreen-main-counter {
+    font-size: 4rem;
+    font-weight: bold;
 }

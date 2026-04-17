@@ -1,0 +1,112 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+
+<html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <link rel="stylesheet" href="css/app.css"/>
+  <link rel="stylesheet" href="css/widget.css"/>
+  <link rel="stylesheet" href="css/ui.css"/>
+  <script type="text/javascript" src="js/storage.js"></script>
+  <script type="text/javascript" src="js/view.js"></script>
+  <script type="text/javascript" src="js/homescreen.js"></script>
+  <script type="text/javascript" src="js/fullscreen.js"></script>
+  <script type="text/javascript" src="js/app.js"></script>
+  <script type="text/javascript" src="js/version.js"></script>
+  <script type="text/javascript" src="js/ui.js"></script>
+  <title>Todo list</title>
+</head>
+
+<body onload="init();"
+      onshow="setViewMode();"
+      onresize="setViewMode();"
+      id="body">
+<div id="fullscreen" class="hidden">
+  <div id="screen-task-list" class="screen hidden">
+    <div class="ui-top-bar">
+      <span id="task-list-header"></span>
+    </div>
+    <div id="task-list" class="ui-navbar-aware"></div>
+    <div class="ui-bottom-nav">
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.exit()"><img src="img/icons/close_stop.png" alt="close"></button>
+      </div>
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.addTask(FullscreenView.currentList)"><img src="img/icons/add.png" alt="back"></button>
+      </div>
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.navigateToListList()"><img src="img/icons/list.png" alt="back"></button>
+      </div>
+    </div>
+  </div>
+  <div id="screen-list-list" class="screen hidden">
+    <div class="ui-top-bar">
+      <span>Task lists</span>
+    </div>
+    <div id="list-list" class="ui-navbar-aware"></div>
+    <div class="ui-bottom-nav">
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.exit()"><img src="img/icons/close_stop.png" alt="close"></button>
+      </div>
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.addList()"><img src="img/icons/add.png" alt="back"></button>
+      </div>
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.navigateToSettings()"><img src="img/icons/settings.png" alt="back"></button>
+      </div>
+    </div>
+  </div>
+  <div id="screen-settings" class="screen hidden">
+    <div class="ui-top-bar">
+      <span>Settings</span>
+    </div>
+    <div class="content ui-navbar-aware">
+      <h3>Main list</h3>
+      <hr>
+      <p class="settings-hint">This list will be one you'll start app with and which will be displayed in widget.</p>
+      <div id="settings-lists"></div>
+      <br>
+      <h3>Widget layout</h3>
+      <hr>
+      <p class="settings-hint">Select preferred layout of homescreen widget.</p>
+      <div class="ui-radio-button-group" id="settings-layout" style="width: 100%;">
+        <div class="ui-radio-button" id="layout-1-col">
+          <button onclick="Settings.select1Col()">1 column</button>
+        </div>
+        <div class="ui-radio-button" id="layout-2-col">
+          <button onclick="Settings.select2Col()">2 columns</button>
+        </div>
+      </div>
+      <br>
+      <h3>About</h3>
+      <hr>
+      <p>Productivity Suite Todo List<br>
+      build #<span id="build-number"></span><br>
+      by Tapeline, 2026.<br>
+      GNU GPL v3.0</p>
+    </div>
+    <div class="ui-bottom-nav">
+      <div class="ui-bottom-nav-button">
+        <button onclick="App.navigateToListList()"><img src="img/icons/ok.png" alt="back"></button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="widget" class="hidden">
+  <div id="widget-1-col" class="widget-layout hidden"></div>
+  <div id="widget-2-col" class="widget-layout hidden"></div>
+</div>
+</body>
+
+<script type="text/javascript">
+  function init() {
+    menu.hideSoftkeys();
+    setViewMode();
+  }
+
+  function setViewMode() {
+    View.applyScreenMode();
+  }
+</script>
+
+</html>

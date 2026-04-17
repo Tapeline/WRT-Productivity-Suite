@@ -1,0 +1,41 @@
+.task {
+    min-height: 48px;
+}
+
+.task-button {
+    background: none;
+    border: none;
+    outline: none;
+    transition: 200ms;
+    height: 48px;
+    padding: 4px;
+    float: right;
+}
+
+.task-button:hover, .task-button:active {
+    background: #288AE5;
+    transition: 200ms;
+}
+
+.task-button-left {
+    float: left;
+}
+
+.task-done span {
+    text-decoration: line-through;
+}
+
+.task-name {
+    min-height: 48px;
+    margin-left: 8px;
+    vertical-align: middle;
+    max-width: 60%;
+    display: inline-block;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.settings-hint {
+    font-size: 12px;
+    font-weight: lighter;
+}
